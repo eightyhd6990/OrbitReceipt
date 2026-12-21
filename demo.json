@@ -1,0 +1,20 @@
+{
+  "destination": "GAJLQRH4OYKEZ6QIDH6UQEXJK42I3S5N3GRF3TSBTSU2HOZOHCFTQOQX",
+  "cases": [
+    {
+      "hash": "6a10de6c1fe28d2ac1eefb4e1b6b0f16635cef42100bd999b4cc1dd67f6192a1",
+      "amount": "1.25",
+      "memo": "ORDER-42"
+    },
+    {
+      "hash": "800b6f4223a342002bca1cab47b804edd454385d68a5133da3c21a575d996733",
+      "amount": "1.20",
+      "memo": "ORDER-42"
+    },
+    {
+      "hash": "119a694d5aeba873cf66ec4c5d4f95fc4bb2a5d9c59a3ea72535b18608b90408",
+      "amount": "1.25",
+      "memo": "ORDER-43"
+    }
+  ]
+}

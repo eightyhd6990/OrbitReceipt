@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>OrbitReceipt · Stellar Testnet</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="shell bar"><b class="word"><span>◎</span> OrbitReceipt</b><b class="net">STELLAR TESTNET</b></div></header>
+<main class="shell">
+<h1>Does this receipt pay the order?</h1>
+<p>Check a public Stellar test payment against your order. No wallet connection or real funds.</p>
+<div class="choices" id="choices"></div>
+<div class="columns">
+<section>
+<h2>Order details</h2>
+<form id="order" autocomplete="off">
+<label>Merchant destination<input id="destination" name="destination" maxlength="56" required placeholder="Public G address" spellcheck="false"></label>
+<div class="pair"><label>Expected XLM<input name="amount" id="amount" inputmode="decimal" required></label><label>Exact text memo<input id="memo" name="memo" maxlength="28" required spellcheck="false"></label></div>
+<label>Transaction hash<textarea id="hash" name="hash" rows="2" required maxlength="64" spellcheck="false"></textarea></label>
+<button type="submit" id="check" class="primary">Check testnet receipt →</button>
+</form>
+<p class="hint">Only the hash goes to Stellar’s testnet Horizon API. Never paste a secret key.</p>
+</section>
+<section class="ticket" aria-live="polite">
+<div id="label">READY TO CHECK</div><h2 id="result">Pick a test case</h2>
+<p id="note">Each sample tests a different claim against the same order. You can also paste your own public test data.</p>
+<dl id="actual"></dl>
+<a id="proof" target="_blank" rel="noreferrer" hidden>View on Horizon ↗</a>
+<button type="button" id="record" hidden>Mark as used in this session</button>
+</section></div>
+<footer>One direct native XLM payment per order. Recording is local to this server session. Restarting the server clears the history. This lab is for testing only.</footer>
+</main><script src="/app.js"></script>
+</body></html>
